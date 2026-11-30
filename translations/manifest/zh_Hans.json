@@ -1,5 +1,5 @@
 {
-    "hash": "80b7903d2ec2e2b13bc43b223abeca7b",
+    "hash": "d0bfad5965cd82b70258717e205d5a6f",
     "names": "6bfe8118f63dad0b91acffcc9c931944",
     "novels": {
         "evs_10200010101": "a6b029057bc445487f47cb109ceb113e",
@@ -70,8 +70,8 @@
         "evs_10300040201": "39f30a8fc2cac66faccb8285fe3dd099",
         "evs_10300050101": "4b3d079956b62816a86843aeb3626e50",
         "evs_10300050201": "c3a27fddcf21614c6f5c52a6f3794062",
-        "evs_10300060101": "feaf9a69271ce516f528c68d59076863",
-        "evs_10300060201": "90bf8875487c15f721065c7f25ef990e",
+        "evs_10300060101": "b400e14266ba0ccf8fc5ca571859dbdb",
+        "evs_10300060201": "e54370cc37e50e46332121ff06681e8a",
         "evs_10300060301": "3a45c60a041c0503d79b012bc474ce1f",
         "evs_10400010101": "3b8ab45d199d87d58116328a8d2e69fd",
         "evs_10600010101": "bb641b3d2578801749e4519416a817c2",
@@ -1494,6 +1494,6 @@
         "Button_Party_On.png": "cde35d2315742af96a98969d77503217",
         "manifest.json": "16872b930fc87b08278be46ee48e618b"
     },
-    "static": "df77a5f34980c3990acfb5a6a5a15cb4",
+    "static": "f57f51bc24e2c932ed6f7495978ab1ca",
     "ui_texts": "b4cd2050eb4da15f2f5810a2338f5584"
 }
